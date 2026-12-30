@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="355" viewBox="0 0 1200 355">
+<title>Shanee Hadad • Software Engineer • Backend and Applied AI</title>
+<rect width="1200" height="355" rx="26" fill="#191a38"/>
+<g font-family="Arial, sans-serif">
+<text x="65" y="86" font-family="monospace" font-size="21" letter-spacing="4" fill="#a9e9da">@shaneegat</text>
+<text x="60" y="203" font-size="91" font-weight="bold" letter-spacing="-4" fill="#fff4e8">Shanee Hadad</text>
+<text x="65" y="271" font-size="31" fill="#cfbaff">Software Engineer  ·  Backend &amp; Applied AI</text>
+</g>
+<g stroke="#bca7ff" stroke-width="2" fill="none" opacity=".65">
+<path d="M766 98L923 53 766 177 923 177 766 98 923 301 766 177M766 256L923 53 1090 115 923 177 1090 240 923 301 766 256 923 177M923 53L1090 240M923 301L1090 115"/>
+</g>
+<g fill="#a9e9da"><circle cx="766" cy="98" r="14"/><circle cx="766" cy="177" r="14"/><circle cx="766" cy="256" r="14"/></g>
+<g fill="#cfbaff"><circle cx="923" cy="53" r="18"/><circle cx="923" cy="177" r="18"/><circle cx="923" cy="301" r="18"/></g>
+<g fill="#ffad85"><circle cx="1090" cy="115" r="22"/><circle cx="1090" cy="240" r="22"/></g>
+</svg>
